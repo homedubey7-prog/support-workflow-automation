@@ -1,0 +1,11 @@
+﻿{
+  "routing_rules": [
+    {
+      "id": "rule_001",
+      "name": "Critical Technical",
+      "assign_to": "sr_engineer_on_call",
+      "response_sla_hours": 0.5,
+      "resolution_sla_hours": 4
+    }
+  ]
+}

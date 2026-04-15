@@ -1,0 +1,3 @@
+﻿ticket_number,created_date,customer_name,subject,priority,category,status
+SUP-025401,2026-04-15,John Smith,URGENT: System Down,P1,Technical,Closed
+SUP-025402,2026-04-15,Sarah Johnson,Billing Issue,P2,Billing,Closed
